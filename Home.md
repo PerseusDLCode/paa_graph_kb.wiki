@@ -1,6 +1,6 @@
 # The Perseus Art and Archaeology Graph Knowledge Base (part of the Perseus Art and Archaeology Project)
 
-The paa~graph~\_kb repository is the first piece of an ambitious new
+The paa graph kb repository is the first piece of an ambitious new
 Perseus project to revive and expand Perseus\'s work to create digital
 resources for the study of the ancient world. This new project
 (code-named PAAP, for Perseus Art and Archaeology Project) will have

@@ -6,8 +6,7 @@ Corrections welcome.
 ## Background {#where-this-came-from}
 
 The Perseus Art & Archaeology (PAA) collection has a long migration
-history. This section is a working summary, not a substitute for that
-fuller account.
+history.
 
 1.  **HyperCard era.** The original PAA materials were deployed as a
     HyperCard stack, with links out to images distributed on CD-ROM ---
